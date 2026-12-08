@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: telecode-studio
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: EXECUTOR_MODE
+        value: auto
+      - key: JUDGE0_URL
+        value: https://ce.judge0.com
+      - key: MAX_EXEC_SECONDS
+        value: "10"
+      - key: MAX_MEMORY_MB
+        value: "2048"
+      - key: DEV_AUTH
+        value: "false"
